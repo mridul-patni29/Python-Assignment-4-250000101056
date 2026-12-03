@@ -1,0 +1,6 @@
+print(int(9.99), type(int(9.99)))
+print(int("123"), type(int("123")))
+print(float(5), type(float(5)))
+print(float("2.75"), type(float("2.75")))
+print(str(456), type(str(456)))
+print(str(3.14), type(str(3.14)))

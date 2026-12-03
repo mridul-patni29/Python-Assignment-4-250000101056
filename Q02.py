@@ -1,0 +1,5 @@
+nums = (34, 12, 89, 5, 67)
+print("Collection:", nums)
+print("Maximum:", max(nums))
+print("Minimum:", min(nums))
+print("max of strings:", max(["apple", "mango", "banana"]))

@@ -1,0 +1,6 @@
+print("abs(-25)          =", abs(-25))
+print("abs(-3.7)         =", abs(-3.7))
+print("round(4.567)      =", round(4.567))
+print("round(4.567, 2)   =", round(4.567, 2))
+print("pow(3, 4)         =", pow(3, 4))
+print("pow(2, -2)        =", pow(2, -2))
